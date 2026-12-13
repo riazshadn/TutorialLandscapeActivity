@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:background="#67E7DB"
+    android:layout_height="match_parent"
+
+    tools:context=".ActivityLayout">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Hello World"
+        android:textSize="50dp"
+        android:gravity="center"
+        android:textStyle="bold"
+        android:background="#C4D926F4"
+        android:textColor="#F8E21C"
+        />
+
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="130dp"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:background="#75EBED">
+
+        <TextView
+            android:layout_width="156dp"
+            android:layout_height="89dp"
+            android:background="#C4ED4BB9"
+            android:gravity="center"
+            android:text="Hello World"
+            android:textColor="#F4F44F"
+            android:textSize="30sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="156dp"
+            android:layout_height="89dp"
+            android:background="#C4ED4BB9"
+            android:gravity="center"
+            android:text="Hello World"
+            android:textColor="#F4F44F"
+            android:textSize="30sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="156dp"
+            android:layout_height="89dp"
+            android:background="#C4ED4BB9"
+            android:gravity="center"
+            android:text="Hello World"
+            android:textColor="#F4F44F"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            />
+
+
+
+    </LinearLayout>
+
+
+
+</LinearLayout>
